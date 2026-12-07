@@ -1,0 +1,23 @@
+/* Charte « Formation AI » — voir STYLE.md */
+:root{
+  --fond:#F7F7F5; --texte:#14171A; --texte-2:#5F6670;
+  --carte:#FFFFFF; --filet:#E4E5E1; --accent:#3B5BFF;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --fond:#0E1116; --texte:#F2F3F5; --texte-2:#A3A9B3;
+    --carte:#171B22; --filet:#262B34; --accent:#7C93FF;
+  }
+}
+body{background:var(--fond);color:var(--texte);
+  font-family:Inter,"Roboto Flex",system-ui,sans-serif;margin:0}
+h1{font-size:clamp(2.5rem,8vw,6rem);font-weight:800;
+  font-variation-settings:"wght" 800;letter-spacing:-.03em;line-height:1}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.carte{background:var(--carte);border:1px solid var(--filet);
+  border-radius:20px;padding:24px}
+.carte.grande{grid-column:span 2;grid-row:span 2}
+.carte small{color:var(--texte-2)}
+a,.bouton{color:var(--accent)}
+@media (max-width:900px){.bento{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.bento{grid-template-columns:1fr}.carte.grande{grid-column:auto;grid-row:auto}}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Apprendre l'IA, pas à pas.">
+  <rect width="1200" height="360" fill="#0E1116"/>
+  <text x="60" y="150" font-family="Inter, 'Roboto Flex', Arial, sans-serif" font-size="84" font-weight="800" fill="#F2F3F5" letter-spacing="-2">Apprendre l'IA,</text>
+  <text x="60" y="240" font-family="Inter, 'Roboto Flex', Arial, sans-serif" font-size="84" font-weight="800" fill="#F2F3F5" letter-spacing="-2">pas à pas.</text>
+  <rect x="740" y="262" width="400" height="64" rx="32" fill="#7C93FF"/>
+  <text x="940" y="303" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="600" fill="#0E1116">Commencer le module 1</text>
+</svg>
