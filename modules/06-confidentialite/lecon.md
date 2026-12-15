@@ -204,7 +204,7 @@ Un petit quiz pour valider vos acquis : trois questions, sans pression.
 
 </details>
 
-**Prochaine étape :** module 7, fonctions avancées (bientôt disponible).
+**Prochaine étape :** [module 7, fonctions avancées](../07-fonctions-avancees/lecon.md).
 
 ## Fiche de suivi
 
@@ -219,26 +219,5 @@ Cochez au fur et à mesure pour garder la trace de votre progression.
 
 Ma règle personnelle de confidentialité : ______
 
-## Ressources écartées
-
-Voici ce qu’on a regardé sans le retenir, et pourquoi.
-
-- **Principes pour des technologies d’IA générative responsables** (Commissariat à la protection de la vie privée du Canada, 7 décembre 2023) : destinés aux organisations, et de plus de 12 mois : <https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/ia-technologie-et-innovation/intelligence-artificielle/gd_principes_ia/>
-- **Rapport conjoint complet sur OpenAI** (6 mai 2026) : trop long et juridique pour des débutants : <https://www.cai.gouv.qc.ca/uploads/pdfs/CAI_RAP_conj_OpenAI.pdf>
-- **Guide d’application des mesures sur l’IA générative** (ministère de la Cybersécurité et du Numérique, 2025) : destiné à l’administration publique : <https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/cybersecurite_numerique/Publications/Strategie_IA/GU_lignes_dir_IAG_2025.pdf>
-- **Guide de Santé Québec sur l’utilisation responsable de l’IA** (août 2026) : destiné au personnel du réseau de la santé.
-- **Chapitre 6 d’OpenClassrooms** (*Utilisez l’IA de manière responsable et transparente*) : à explorer plus tard, mais non lu : <https://openclassrooms.com/fr/courses/8204091-integrez-l-ia-generative-dans-votre-quotidien/9202531-utilisez-l-ia-de-maniere-responsable-et-transparente>
-
-## Éléments non vérifiés
-
-Par souci de transparence, voici ce qu’on n’a pas pu confirmer.
-
-- Ce module n’est pas un avis juridique, et son rédacteur n’est pas juriste.
-- Les durées de toutes les ressources sont des estimations.
-- La ressource 1 date du 6 mai 2025 (plus de 12 mois), mais ses conseils restent stables.
-- La ressource 3 décrit les réglages de ChatGPT seulement : ils changent souvent, et la page est traduite automatiquement. Les réglages des autres assistants n’ont pas été vérifiés.
-- La capsule 4 vient d’un contexte universitaire. Elle a été vérifiée à partir d’extraits de recherche, et sa date est inconnue.
-- Les constats de l’enquête conjointe visent OpenAI et l’entraînement et le déploiement initiaux de ChatGPT. Les autres outils n’y sont pas évalués.
-- L’état des projets de loi canadiens sur l’IA et celui du droit d’auteur sur les contenus générés par l’IA n’ont pas été confirmés.
-- Les liens ont été ouverts par un outil de lecture, pas dans un navigateur.
-- Transparence : la ressource 3 vient d’OpenAI. Les autres viennent d’organismes publics et d’une université, et aucune d’Anthropic.
+> [!NOTE]
+> Les ressources écartées et les éléments non vérifiés de ce module sont regroupés dans les annexes : [Ressources écartées](../../annexes/ressources-ecartees.md#module-6) et [Éléments non vérifiés](../../annexes/elements-non-verifies.md#module-6).

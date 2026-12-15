@@ -187,21 +187,5 @@ Cochez au fur et à mesure pour garder la trace de votre progression.
 
 Ma relance préférée : ______
 
-## Ressources écartées
-
-Voici ce qu’on a regardé sans le retenir, et pourquoi.
-
-- **The Description-Discernment loop** (Claude Academy, 30 à 60 min, anglais) : excellente, mais c’est un projet complet, donc trop long pour ce module. Pour aller plus loin : <https://www.anthropic.com/ai-fluency/description-discernment-loop>
-- **Prompting guide 101** (Google, guide PDF, édition d’avril 2024) : gratuit et utile, avec des exemples d’itération, mais long et de plus de 12 mois : <https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf>
-- **Cours en ligne sur l’itération** (Udemy, Skillshare, Coursera) : payants, ou gratuité non confirmée.
-
-## Éléments non vérifiés
-
-Par souci de transparence, voici ce qu’on n’a pas pu confirmer.
-
-- La durée de la ressource 1 vient de la page (« 7 minutes ») ; celles de la ressource 2 et de la capsule sont des estimations.
-- La ressource 2 a été vérifiée à partir d’extraits de recherche, pas d’une lecture complète de la page.
-- La ressource 1 existe aussi en français (Canada) selon le sélecteur de langue du site, mais ce lien n’a pas été vérifié.
-- La capsule est un article de média (Tom’s Guide) qui contient des liens d’affiliation et vise ChatGPT. Les phrases fonctionnent avec d’autres assistants.
-- Les liens ont été ouverts par un outil de lecture, pas dans un navigateur.
-- Transparence : les ressources viennent de Google, d’OpenAI et d’un média, et non d’Anthropic. Elles ont été retenues d’après la grille de sélection et peuvent être remplacées.
+> [!NOTE]
+> Les ressources écartées et les éléments non vérifiés de ce module sont regroupés dans les annexes : [Ressources écartées](../../annexes/ressources-ecartees.md#module-3) et [Éléments non vérifiés](../../annexes/elements-non-verifies.md#module-3).

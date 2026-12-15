@@ -207,22 +207,5 @@ Cochez au fur et à mesure pour garder la trace de votre progression.
 
 Ma règle de vérification personnelle : ______
 
-## Ressources écartées
-
-Voici ce qu’on a regardé sans le retenir, et pourquoi.
-
-- **A closer look at Discernment** (Claude Academy, 20 min, anglais) : très bon complément sur l’évaluation des réponses, mais plus long et centré sur un exercice dans un domaine d’expertise. Pour aller plus loin : <https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment>
-- **Articles de médias sur les « signes d’hallucination »** : utiles, mais de dernier recours, et redondants avec la ressource 1.
-- **Documents juridiques ou universitaires européens** sur l’IA générative : cadre français ou européen, donc moins adaptés au contexte québécois.
-- **Articles de recherche sur les hallucinations** (arXiv) : trop techniques pour des débutants.
-
-## Éléments non vérifiés
-
-Par souci de transparence, voici ce qu’on n’a pas pu confirmer.
-
-- Les durées de la ressource 1 et de la ressource 2 sont des estimations.
-- La page de la ressource 2 n’a pas pu être lue directement (accès bloqué) : son contenu a été vérifié à partir d’extraits de recherche.
-- La ressource 1 est gratuite avec un compte, selon la page. La vidéo du chapitre n’a pas été visionnée.
-- La capsule 3 (IBM Technology) : aucun lien direct vérifié, durée de ≈ 9 min tirée d’un site tiers, date de publication inconnue.
-- Les liens ont été ouverts par un outil de lecture, pas dans un navigateur.
-- Transparence : les ressources viennent d’OpenClassrooms, d’OpenAI et d’IBM, et non d’Anthropic. Elles ont été retenues d’après la grille de sélection et peuvent être remplacées.
+> [!NOTE]
+> Les ressources écartées et les éléments non vérifiés de ce module sont regroupés dans les annexes : [Ressources écartées](../../annexes/ressources-ecartees.md#module-4) et [Éléments non vérifiés](../../annexes/elements-non-verifies.md#module-4).

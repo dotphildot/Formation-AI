@@ -184,7 +184,7 @@ Un petit quiz pour valider vos acquis : trois questions, sans pression.
 
 </details>
 
-**Prochaine étape :** module 3, itérer et affiner les réponses (bientôt disponible).
+**Prochaine étape :** [module 3, itérer et affiner les réponses](../03-affiner-les-reponses/lecon.md).
 
 ## Fiche de suivi
 
@@ -198,22 +198,5 @@ Cochez au fur et à mesure pour garder la trace de votre progression.
 
 Ma meilleure astuce pour écrire une demande : ______
 
-## Ressources écartées
-
-Voici ce qu’on a regardé sans le retenir, et pourquoi.
-
-- **Best practices for prompt engineering** (Anthropic, article de ≈ 20 min, anglais) : gratuit et officiel, mais long, et daté du 10 novembre 2025 (plus de 12 mois). Pour aller plus loin : <https://claude.com/resources/articles/best-practices-for-prompt-engineering>
-- **Prompting 101** (Anthropic, vidéo) : orienté vers les développeurs (demandes de production), donc trop technique pour ce module.
-- **Bonnes pratiques d’ingénierie de prompts pour ChatGPT** (centre d’aide OpenAI) : traduit automatiquement et redondant avec la ressource 1. <https://help.openai.com/fr-fr/articles/10032626-bonnes-pratiques-de-prompt-engineering-pour-chatgpt>
-- **Cours en ligne sur les demandes** (Pluralsight, Educative, Skillshare, Udemy) : gratuité non confirmée, ou payant.
-
-## Éléments non vérifiés
-
-Par souci de transparence, voici ce qu’on n’a pas pu confirmer.
-
-- La durée de la ressource 1 (estimation), celle de la ressource 2 (15 min, affichée par la page; vidéo de 12 min) et celle de la capsule (≈ 8 min 30, selon un site tiers).
-- La page OpenAI en français : la version consultée par notre outil s’affichait en anglais, même si une version française existe. La page traite aussi de ChatGPT Work et de Codex : lisez surtout la partie générale sur les demandes.
-- La capsule de Jeff Su date du 1er août 2023 (plus de 12 mois). Sa description renvoie à ses propres formations, à ignorer.
-- Un compte gratuit peut être requis pour suivre la progression sur Claude Academy.
-- Les liens ont été ouverts par un outil de lecture, pas dans un navigateur, et la vidéo n’a pas été visionnée.
-- Transparence : la ressource 2 vient d’Anthropic, l’éditeur de Claude, qui a aidé à préparer ce plan, et la ressource 1 vient d’OpenAI. Elles ont été retenues d’après la grille de sélection et peuvent être remplacées.
+> [!NOTE]
+> Les ressources écartées et les éléments non vérifiés de ce module sont regroupés dans les annexes : [Ressources écartées](../../annexes/ressources-ecartees.md#module-2) et [Éléments non vérifiés](../../annexes/elements-non-verifies.md#module-2).

@@ -187,7 +187,7 @@ Un petit quiz pour valider vos acquis : trois questions, sans pression.
 
 </details>
 
-**Prochaine étape :** module 2, écrire de bonnes demandes (bientôt disponible).
+**Prochaine étape :** [module 2, écrire de bonnes demandes](../02-bonnes-demandes/lecon.md).
 
 ## Fiche de suivi
 
@@ -202,23 +202,5 @@ Cochez au fur et à mesure pour garder la trace de votre progression.
 
 Une chose qui m’a surpris : ______
 
-## Ressources écartées
-
-Voici ce qu’on a regardé sans le retenir, et pourquoi.
-
-- **Cours Coursera sur l’IA générative** : gratuité non confirmée (essai ou certificat payant).
-- **Elements of AI** (Université d’Helsinki) : gratuit, mais inscription requise, très long et centré sur l’IA classique.
-- **Objectif IA** (CIFAR / OpenClassrooms) : gratuit et en français, mais de 4 à 5 h. Suite possible : <https://cifar.ca/fr/ia/objectifia/>
-- **Introduction to Generative AI** (Google Skills) : 45 min, en partie centré sur Google Cloud; version française non confirmée.
-- **« Comment ChatGPT génère vraiment un mot »** (Projets IA, 27 min) : trop technique pour une introduction. À garder pour plus tard : <https://podcast.ausha.co/projets-ia/comment-chatgpt-genere-vraiment-un-mot-architecture-complete>
-
-## Éléments non vérifiés
-
-Par souci de transparence, voici ce qu’on n’a pas pu confirmer.
-
-- La durée de la ressource 1 (estimation) et celles des ressources 2 et 3 (affichées par le site, non chronométrées).
-- La capsule 3Blue1Brown date de novembre 2024 (plus de 12 mois); sa durée vient d’un site tiers, et les sous-titres français ne sont pas confirmés.
-- Un compte gratuit peut être requis pour suivre la progression sur Claude Academy.
-- Les outils cités en exemple (Midjourney, Sora, Club illico, etc.) peuvent évoluer, et l’existence et les limites des versions gratuites des assistants sont à confirmer sur leur site.
-- Les liens ont été ouverts par un outil de lecture, pas dans un navigateur, et la vidéo n’a pas été visionnée.
-- Transparence : deux ressources sur quatre viennent d’Anthropic, l’éditeur de Claude, qui a aidé à préparer ce plan. Elles ont été retenues d’après la grille de sélection et peuvent être remplacées.
+> [!NOTE]
+> Les ressources écartées et les éléments non vérifiés de ce module sont regroupés dans les annexes : [Ressources écartées](../../annexes/ressources-ecartees.md#module-1) et [Éléments non vérifiés](../../annexes/elements-non-verifies.md#module-1).

@@ -190,7 +190,7 @@ Un petit quiz pour valider vos acquis : trois questions, sans pression.
 
 </details>
 
-**Prochaine étape :** module 8, intégrer l’IA dans ses routines de travail (bientôt disponible).
+**Prochaine étape :** [module 8, intégrer l’IA dans ses routines de travail](../08-routines-de-travail/lecon.md).
 
 ## Fiche de suivi
 
@@ -205,24 +205,5 @@ Cochez au fur et à mesure pour garder la trace de votre progression.
 
 La fonction que je vais utiliser en premier : ______
 
-## Ressources écartées
-
-Voici ce qu’on a regardé sans le retenir, et pourquoi.
-
-- **Utilisation de GPT personnalisés** (OpenAI Academy, 10 avril 2026) : utile, mais plus avancé (création d’assistants sur mesure) : <https://openai.com/fr-CA/academy/custom-gpts/>
-- **Projets dans ChatGPT** (centre d’aide OpenAI) : très détaillé, mais redondant avec la ressource 1 : <https://help.openai.com/fr-ca/articles/10169521>
-- **FAQ sur la mémoire** (centre d’aide OpenAI) : pour approfondir la mémoire et ses contrôles : <https://help.openai.com/fr-ca/articles/8983136-what-is-memory>
-- **Articles de médias sur les fonctions gratuites de Claude** : utiles pour se repérer, mais de dernier recours, avec des liens d’affiliation.
-- **Cours en ligne sur les fonctions avancées de l’IA** : payants, ou gratuité non confirmée.
-
-## Éléments non vérifiés
-
-Par souci de transparence, voici ce qu’on n’a pas pu confirmer.
-
-- Les durées des ressources sont des estimations, et celle de la capsule n’a pas pu être vérifiée.
-- Les pages d’OpenAI Academy ont été vérifiées à partir d’extraits de recherche, pas d’une lecture complète.
-- Le centre d’aide de Claude décrit une nouvelle version des projets, en bêta, déployée par étapes. Ses pages ne s’accordent pas toutes sur la mémoire selon le forfait : vérifiez dans votre compte.
-- Le contenu de ce module couvre ChatGPT et Claude seulement. Gemini, Copilot et les autres assistants n’ont pas été vérifiés.
-- La capsule est sponsorisée par Zapier (à sauter) et vise ChatGPT : certaines fonctions montrées peuvent dépendre du forfait.
-- Les liens ont été ouverts par un outil de lecture, pas dans un navigateur.
-- Transparence : la ressource 3 vient d’Anthropic, l’éditeur de Claude, qui a aidé à préparer ce plan; les ressources 1 et 2 viennent d’OpenAI. Elles ont été retenues d’après la grille de sélection et peuvent être remplacées.
+> [!NOTE]
+> Les ressources écartées et les éléments non vérifiés de ce module sont regroupés dans les annexes : [Ressources écartées](../../annexes/ressources-ecartees.md#module-7) et [Éléments non vérifiés](../../annexes/elements-non-verifies.md#module-7).

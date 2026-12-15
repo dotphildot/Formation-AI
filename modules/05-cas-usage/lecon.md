@@ -185,7 +185,7 @@ Un petit quiz pour valider vos acquis : trois questions, sans pression.
 
 </details>
 
-**Prochaine étape :** module 6, confidentialité, sécurité et usage responsable (bientôt disponible).
+**Prochaine étape :** [module 6, confidentialité, sécurité et usage responsable](../06-confidentialite/lecon.md).
 
 ## Fiche de suivi
 
@@ -200,22 +200,5 @@ Cochez au fur et à mesure pour garder la trace de votre progression.
 
 La tâche que je vais essayer en premier : ______
 
-## Ressources écartées
-
-Voici ce qu’on a regardé sans le retenir, et pourquoi.
-
-- **Prompting guide 101** (Google, guide PDF, avril 2024) : exemples par métier, mais long et de plus de 12 mois : <https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf>
-- **Autres chapitres du cours OpenClassrooms** : bonne suite logique si vous voulez approfondir : <https://openclassrooms.com/fr/courses/8204091-integrez-l-ia-generative-dans-votre-quotidien>
-- **Cours en ligne sur les usages de l’IA au travail** (Udemy, Skillshare, Coursera) : payants, ou gratuité non confirmée.
-
-## Éléments non vérifiés
-
-Par souci de transparence, voici ce qu’on n’a pas pu confirmer.
-
-- Les durées des ressources 1 et 3 sont des estimations ; celle de la capsule n’a pas pu être vérifiée.
-- La ressource 3 a été vérifiée à partir d’extraits de recherche, pas d’une lecture complète de la page.
-- La ressource 1 est gratuite avec un compte, selon la page. Sa vidéo n’a pas été visionnée.
-- La capsule 4 est sponsorisée par Zapier (à sauter) et vise ChatGPT : certaines fonctions montrées peuvent dépendre de l’offre utilisée.
-- La ressource 2 existe aussi en français (Canada) selon le sélecteur de langue du site, mais ce lien n’a pas été vérifié.
-- Les liens ont été ouverts par un outil de lecture, pas dans un navigateur.
-- Transparence : les ressources viennent d’OpenClassrooms, de Google, d’OpenAI et d’un créateur indépendant, et non d’Anthropic. Elles ont été retenues d’après la grille de sélection et peuvent être remplacées.
+> [!NOTE]
+> Les ressources écartées et les éléments non vérifiés de ce module sont regroupés dans les annexes : [Ressources écartées](../../annexes/ressources-ecartees.md#module-5) et [Éléments non vérifiés](../../annexes/elements-non-verifies.md#module-5).
