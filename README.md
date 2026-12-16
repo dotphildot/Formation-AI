@@ -1,5 +1,3 @@
-<p align="right"><sub>Tu veux poursuivre ton apprentissage de l’IA, ou explorer la gouvernance des données et de l’IA? <a href="https://www.linkedin.com/in/VOTRE-PROFIL">Contacte-moi sur LinkedIn</a>.</sub></p>
-
 <a href="modules/01-ia-generative/lecon.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
@@ -79,6 +77,7 @@ Pour garder les leçons légères, deux annexes regroupent, module par module :
 │   ├── ressources-ecartees.md
 │   └── elements-non-verifies.md
 ├── assets/
+│   ├── auteur.png
 │   ├── banner-light.svg
 │   └── banner-dark.svg
 └── modules/
@@ -101,3 +100,13 @@ Pour garder les leçons légères, deux annexes regroupent, module par module :
 ```
 
 Les prochains modules suivront le même nommage : `modules/NN-sujet/lecon.md`.
+
+## À propos
+
+<img src="assets/auteur.png" alt="Photo de l’auteur du parcours" width="110" align="left" hspace="16">
+
+Ce parcours a été conçu pour aider les débutants à se lancer pas à pas dans l’IA générative.
+
+Tu veux poursuivre ton apprentissage de l’IA, ou explorer la gouvernance des données et de l’IA? [Contacte-moi sur LinkedIn](https://www.linkedin.com/in/philippe-morin-915a783/).
+
+<br clear="left">
